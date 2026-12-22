@@ -23,7 +23,7 @@ class TestCalculator(unittest.TestCase):
 
 # Main application
 if _name_ == "_main_":
-    print("Student Calculator")
+    print("Student Calculator nn")
     print("Addition:", add(10, 20))
     print("Subtraction:", subtract(20, 10))
     print("Multiplication:", multiply(5, 4))
